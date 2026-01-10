@@ -20,11 +20,11 @@ This project was built to practice React state management, grid logic, and inter
 
 ## How to Run
 
-1. Clone the repo:
+1. Clone the repository:
    ```bash
    git clone https://github.com/brendanbobryk/corgi-puzzle-slider.git
 
-2. Navigate into the project folder:
+2. Navigate to the project folder:
     ```bash
     cd corgi-puzzle-slider
 
