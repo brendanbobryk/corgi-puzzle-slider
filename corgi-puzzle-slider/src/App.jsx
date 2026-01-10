@@ -75,6 +75,7 @@ const styles = {
     gridTemplateColumns: "repeat(3, 90px)",
     gap: "10px",
     marginTop: "20px",
+    justifyContent: "center",
   },
   tile: {
     width: "90px",
