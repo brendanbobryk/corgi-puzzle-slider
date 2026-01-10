@@ -1,6 +1,9 @@
 import { useState } from "react";
+import corgiImg from "./assets/corgi.jpg";
 
 const SOLVED = [1, 2, 3, 4, 5, 6, 7, 8, null];
+const TILE_SIZE = 90;
+const GRID_SIZE = 3;
 
 export default function App() {
   const [tiles, setTiles] = useState(shuffle(SOLVED));
@@ -14,8 +17,8 @@ export default function App() {
     const validMoves = [
       emptyIndex - 1,
       emptyIndex + 1,
-      emptyIndex - 3,
-      emptyIndex + 3,
+      emptyIndex - GRID_SIZE,
+      emptyIndex + GRID_SIZE,
     ];
 
     if (!validMoves.includes(index)) return;
@@ -47,7 +50,20 @@ export default function App() {
               opacity: tile ? 1 : 0.3,
             }}
           >
-            {tile}
+            {tile && (
+              <div
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  backgroundImage: `url(${corgiImg})`,
+                  backgroundSize: `${GRID_SIZE * TILE_SIZE}px ${GRID_SIZE * TILE_SIZE}px`,
+                  backgroundPosition: `${-((tile - 1) % GRID_SIZE) * TILE_SIZE}px ${
+                    -Math.floor((tile - 1) / GRID_SIZE) * TILE_SIZE
+                  }px`,
+                  borderRadius: "12px",
+                }}
+              />
+            )}
           </div>
         ))}
       </div>
@@ -83,8 +99,6 @@ const styles = {
     display: "flex",
     alignItems: "center",
     justifyContent: "center",
-    fontSize: "26px",
-    fontWeight: "bold",
     borderRadius: "12px",
     transition: "transform 0.1s, background-color 0.2s",
   },
