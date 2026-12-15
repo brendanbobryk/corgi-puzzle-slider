@@ -20,23 +20,14 @@ This project was built to practice React state management, grid logic, and inter
 
 ## How to Run
 
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/brendanbobryk/corgi-puzzle-slider.git
+```sh
+git clone https://github.com/brendanbobryk/corgi-puzzle-slider.git
+cd corgi-puzzle-slider/corgi-puzzle-slider
+npm ci
+npm run dev
+```
 
-2. Navigate to the project folder:
-    ```bash
-    cd corgi-puzzle-slider
-
-3. Install dependencies:
-    ```bash
-    npm install
-
-4. Start the development server:
-    ```bash
-    npm run dev
-
-5. Open your browser at the local address shown in the terminal (usually http://localhost:5173) to play!
+Open the local URL printed by Vite. To build for production, run `npm run build` from the same folder.
 
 ## License
 
